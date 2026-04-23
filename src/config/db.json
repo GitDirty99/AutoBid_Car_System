@@ -1,0 +1,14 @@
+{
+    "development": {
+        "url": "mongodb://localhost:27017",
+        "database": "my_database"
+    },
+    "test": {
+        "url": "mongodb://localhost:27017",
+        "database": "my_database_test"
+    },
+    "production": {
+        "url": "mongodb://localhost:27017",
+        "database": "my_database_prod"
+    }
+}

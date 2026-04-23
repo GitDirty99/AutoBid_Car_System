@@ -1,0 +1,7 @@
+{
+  "language": "typescript",
+  "framework": "next",
+  "database": "mongodb",
+  "projectDir": "src",
+  "mongoDriver": "mongoose"
+}

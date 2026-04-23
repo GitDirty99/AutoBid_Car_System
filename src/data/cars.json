@@ -1,0 +1,48 @@
+[
+    {
+        "_id": "507f191e810c19729de87001",
+        "sellerId": "507f191e810c19729de86002",
+        "title": "Toyota Avanza 1.3 G 2019",
+        "brand": "Toyota",
+        "model": "Avanza",
+        "year": 2019,
+        "condition": "baik",
+        "description": "Servis rutin, kilometer 78.000, pajak hidup.",
+        "startingPrice": 185000000,
+        "images": [
+            "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1200&q=80",
+            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200&q=80"
+        ],
+        "status": "approved"
+    },
+    {
+        "_id": "507f191e810c19729de87002",
+        "sellerId": "507f191e810c19729de86003",
+        "title": "Honda Brio RS 2021",
+        "brand": "Honda",
+        "model": "Brio",
+        "year": 2021,
+        "condition": "sangat_baik",
+        "description": "Tangan pertama, full record bengkel resmi.",
+        "startingPrice": 195000000,
+        "images": [
+            "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&q=80"
+        ],
+        "status": "approved"
+    },
+    {
+        "_id": "507f191e810c19729de87003",
+        "sellerId": "507f191e810c19729de86002",
+        "title": "Suzuki Ertiga GX 2020",
+        "brand": "Suzuki",
+        "model": "Ertiga",
+        "year": 2020,
+        "condition": "baik",
+        "description": "Mobil keluarga, interior bersih.",
+        "startingPrice": 210000000,
+        "images": [
+            "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1200&q=80"
+        ],
+        "status": "pending"
+    }
+]

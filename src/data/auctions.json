@@ -1,0 +1,21 @@
+[
+    {
+        "_id": "507f191e810c19729de88001",
+        "carId": "507f191e810c19729de87001",
+        "createdByAdmin": "507f191e810c19729de86001",
+        "startDate": "2026-04-01T00:00:00.000Z",
+        "endDate": "2026-04-30T23:59:59.000Z",
+        "status": "open",
+        "currentHighestBid": 205000000
+    },
+    {
+        "_id": "507f191e810c19729de88002",
+        "carId": "507f191e810c19729de87002",
+        "createdByAdmin": "507f191e810c19729de86001",
+        "startDate": "2026-03-01T00:00:00.000Z",
+        "endDate": "2026-03-15T23:59:59.000Z",
+        "status": "closed",
+        "currentHighestBid": 218000000,
+        "winnerUserId": "507f191e810c19729de86004"
+    }
+]

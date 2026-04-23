@@ -1,0 +1,37 @@
+[
+    {
+        "_id": "507f191e810c19729de86001",
+        "name": "Admin Autobid",
+        "email": "admin@autobid.local",
+        "password": "DevPassword123",
+        "role": "admin"
+    },
+    {
+        "_id": "507f191e810c19729de86002",
+        "name": "Budi Santoso",
+        "email": "budi.seller@example.com",
+        "password": "DevPassword123",
+        "role": "seller"
+    },
+    {
+        "_id": "507f191e810c19729de86003",
+        "name": "Ani Wijaya",
+        "email": "ani.seller@example.com",
+        "password": "DevPassword123",
+        "role": "seller"
+    },
+    {
+        "_id": "507f191e810c19729de86004",
+        "name": "Citra Lestari",
+        "email": "citra.buyer@example.com",
+        "password": "DevPassword123",
+        "role": "buyer"
+    },
+    {
+        "_id": "507f191e810c19729de86005",
+        "name": "Dodi Pratama",
+        "email": "dodi.buyer@example.com",
+        "password": "DevPassword123",
+        "role": "buyer"
+    }
+]
